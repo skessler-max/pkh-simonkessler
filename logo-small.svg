@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Pilatus Kletterclub</title>
+
+  <!-- Boulder -->
+  <polygon points="14,86 22,38 48,14 78,26 90,70 72,88" fill="#99e11c"/>
+  <!-- Shaded side for a 3D effect -->
+  <polygon points="48,14 78,26 90,70 72,88 56,52" fill="#588110"/>
+
+  <!-- Climbing holds (route) -->
+  <circle cx="34" cy="74" r="5" fill="#1E1E1E"/>
+  <circle cx="44" cy="58" r="4.5" fill="#1E1E1E"/>
+  <circle cx="36" cy="43" r="4" fill="#1E1E1E"/>
+  <circle cx="50" cy="30" r="4" fill="#1E1E1E"/>
+
+</svg>

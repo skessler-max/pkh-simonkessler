@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <!-- Carabiner -->
+  <path d="M36 23 V37 A11 11 0 0 1 14 37 V23 A11 11 0 0 1 25 12" fill="none" stroke="#95E01E" stroke-width="4" stroke-linecap="round"/>
+  <!-- Gate -->
+  <line x1="36" y1="23" x2="28" y2="12" stroke="#F5F3EF" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Text -->
+  <text x="50" y="32" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#F5F3EF">HAKENSTEIN</text>
+  <text x="51" y="47" font-family="Arial, sans-serif" font-size="10" letter-spacing="2" fill="#95E01E">CLIMBING GEAR</text>
+</svg>
